@@ -1,0 +1,1 @@
+var json_CommuneRPanu_2 = {"type":"FeatureCollection","name":"CommuneRPanu_2","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","Nom":"Commune de Panu"},"geometry":{"type":"Point","coordinates":[19.113906138142045,-3.801472194551904]}}]}
